@@ -1,0 +1,60 @@
+{
+    "books": [
+        {
+            "book_id": "800",
+            "title": "iput",
+            "author": "danella",
+            "category": "singa",
+            "year": 1998,
+            "status": "Dipinjam"
+        },
+        {
+            "book_id": "25117",
+            "title": "Hujan",
+            "author": "Iput",
+            "category": "Novel",
+            "year": 2007,
+            "status": "Tersedia"
+        },
+        {
+            "book_id": "8888",
+            "title": "LAUT BERCERITA",
+            "author": "Leila Chudori",
+            "category": "Novel",
+            "year": 2024,
+            "status": "Tersedia"
+        }
+    ],
+    "members": [
+        {
+            "member_id": "3002",
+            "name": "lala"
+        },
+        {
+            "member_id": "3004",
+            "name": "kaya"
+        },
+        {
+            "member_id": "7878",
+            "name": "danella"
+        }
+    ],
+    "loans": [
+        {
+            "loan_id": "L001",
+            "book_id": "800",
+            "member_id": "7878",
+            "loan_date": "2026-12-14",
+            "due_date": "2026-12-21",
+            "return_date": "2026-12-14"
+        },
+        {
+            "loan_id": "L002",
+            "book_id": "800",
+            "member_id": "3002",
+            "loan_date": "2026-12-21",
+            "due_date": "2026-12-28",
+            "return_date": null
+        }
+    ]
+}
